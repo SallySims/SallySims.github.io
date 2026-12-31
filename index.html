@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sally Sonia Simmons – CV</title>
+<meta name="description" content="Curriculum vitae of Sally Sonia Simmons: researcher and data professional working on population health, demography and machine learning in low- and middle-income countries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --side: #0f3b3d;
+    --side-ink: #e8f1ef;
+    --side-muted: #a9c4c0;
+    --side-chip: rgba(255, 255, 255, 0.1);
+    --gold: #e3a92b;
+    --bg: #fbfbf9;
+    --ink: #1a2326;
+    --muted: #586468;
+    --rule: #dfe4e3;
+    --link: #0d5c5f;
+    --card: #ffffff;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --side: #0a2a2c;
+      --bg: #0f1719;
+      --ink: #e5ebea;
+      --muted: #9badaa;
+      --rule: #27373a;
+      --link: #7fd0d1;
+      --card: #142023;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
+
+  .shell { display: block; min-height: 100vh; }
+  @media (min-width: 60rem) {
+    .shell { display: grid; grid-template-columns: 21rem 1fr; }
+  }
+
+  /* ---------- Sidebar ---------- */
+  .side {
+    background: var(--side);
+    color: var(--side-ink);
+    padding: 2.5rem 1.75rem 2.25rem;
+    position: relative;
+    overflow: hidden;
+  }
+  @media (min-width: 60rem) {
+    .side { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 3rem 2rem; }
+  }
+  .side a { color: var(--side-ink); }
+  .side a:hover { color: var(--gold); }
+
+  .pyramid { display: block; width: 100%; max-width: 9rem; height: auto; margin-bottom: 1.5rem; }
+
+  .side h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 2.1rem;
+    line-height: 1.1;
+    margin: 0 0 0.75rem;
+    letter-spacing: -0.01em;
+  }
+  .tagline { color: var(--side-muted); margin: 0 0 1.75rem; font-size: 0.98rem; }
+
+  .side h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 1.75rem 0 0.6rem;
+    color: var(--gold);
+  }
+  .side ul { list-style: none; margin: 0; padding: 0; }
+  .contact li { padding: 0.2rem 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .chips li {
+    background: var(--side-chip);
+    border-radius: 999px;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.88rem;
+  }
+  .side p { margin: 0; font-size: 0.95rem; }
+
+  /* ---------- Main ---------- */
+  main { padding: 2.5rem 1.5rem 4rem; max-width: 52rem; }
+  @media (min-width: 60rem) { main { padding: 3.5rem 3.5rem 5rem; } }
+
+  main h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.75rem;
+    margin: 0 0 1.5rem;
+    letter-spacing: -0.01em;
+  }
+  main section + section { margin-top: 3.25rem; }
+
+  .timeline { position: relative; margin: 0; padding: 0 0 0 1.75rem; list-style: none; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 0.3rem; top: 0.5rem; bottom: 0.5rem;
+    width: 2px;
+    background: var(--rule);
+  }
+  .item { position: relative; padding-bottom: 1.9rem; }
+  .item:last-child { padding-bottom: 0; }
+  .item::before {
+    content: "";
+    position: absolute;
+    left: -1.75rem; top: 0.5rem;
+    width: 0.65rem; height: 0.65rem;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--gold);
+  }
+  .when {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    margin: 0;
+  }
+  .item h3 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin: 0.1rem 0 0;
+  }
+  .org { color: var(--muted); margin: 0.1rem 0 0.55rem; }
+  .item ul.points { margin: 0; padding-left: 1.1rem; }
+  .item ul.points li { margin: 0.25rem 0; }
+  .item ul.points li::marker { color: var(--gold); }
+  .item p.note { margin: 0.2rem 0 0; }
+
+  footer { margin-top: 3.5rem; color: var(--muted); font-size: 0.88rem; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  @media print {
+    :root { --side: #fff; --side-ink: #000; --side-muted: #333; --side-chip: #eee; --gold: #000; --bg: #fff; --ink: #000; --muted: #333; --rule: #bbb; --link: #000; }
+    .shell { display: block; }
+    .side { position: static; height: auto; padding: 0 0 1rem; border-bottom: 1px solid #000; }
+    .pyramid { display: none; }
+    .side a, main a { text-decoration: none; }
+    main { padding: 1rem 0 0; max-width: none; }
+    .item { break-inside: avoid; }
+    footer { display: none; }
+    body { font-size: 10pt; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <aside class="side">
+    <svg class="pyramid" viewBox="0 0 120 70" aria-hidden="true" focusable="false">
+      <g fill="#e3a92b">
+        <rect x="46" y="4"  width="14" height="7" rx="1.5"/><rect x="62" y="4"  width="12" height="7" rx="1.5"/>
+        <rect x="40" y="13" width="20" height="7" rx="1.5"/><rect x="62" y="13" width="18" height="7" rx="1.5"/>
+        <rect x="32" y="22" width="28" height="7" rx="1.5"/><rect x="62" y="22" width="26" height="7" rx="1.5"/>
+        <rect x="24" y="31" width="36" height="7" rx="1.5"/><rect x="62" y="31" width="34" height="7" rx="1.5"/>
+        <rect x="16" y="40" width="44" height="7" rx="1.5"/><rect x="62" y="40" width="42" height="7" rx="1.5"/>
+        <rect x="8"  y="49" width="52" height="7" rx="1.5"/><rect x="62" y="49" width="50" height="7" rx="1.5"/>
+        <rect x="2"  y="58" width="58" height="7" rx="1.5"/><rect x="62" y="58" width="56" height="7" rx="1.5"/>
+      </g>
+    </svg>
+
+    <h1>Sally Sonia Simmons</h1>
+    <p class="tagline">Researcher and data professional working on population health and demography in low- and middle-income countries, with a focus on Sub-Saharan Africa.</p>
+
+    <h2>Find me</h2>
+    <ul class="contact">
+      <li><a href="mailto:simmonssallysonia@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/sally-sonia-simmons-ba53a5123">LinkedIn</a></li>
+      <li><a href="https://github.com/SallySims">GitHub</a></li>
+      <li><a href="https://huggingface.co/SallySims">Hugging Face</a></li>
+      <li><a href="https://www.researchgate.net/profile/Sally-Simmons/research">ResearchGate</a></li>
+    </ul>
+
+    <h2>Skills</h2>
+    <ul class="chips">
+      <li>Data collection</li>
+      <li>Data governance</li>
+      <li>Analytics and visualisation</li>
+      <li>CRM management</li>
+      <li>Multi-country research</li>
+      <li>Report writing</li>
+      <li>Community outreach</li>
+      <li>Training and upskilling</li>
+    </ul>
+
+    <h2>Tools</h2>
+    <ul class="chips">
+      <li>Excel</li>
+      <li>Power BI</li>
+      <li>Python</li>
+      <li>R</li>
+      <li>SQL</li>
+      <li>GitHub</li>
+      <li>Hugging Face</li>
+      <li>Flourish</li>
+    </ul>
+
+    <h2>Publications</h2>
+    <p>2019–2026: <a href="https://www.researchgate.net/profile/Sally-Simmons/research">see ResearchGate</a></p>
+
+    <h2>References</h2>
+    <p>Available on request.</p>
+  </aside>
+
+  <main>
+    <section id="experience">
+      <h2>Work experience</h2>
+      <ol class="timeline">
+
+        <li class="item">
+          <p class="when">2024–2026</p>
+          <h3>Researcher</h3>
+          <p class="org">The Inclusion Initiative, LSE, UK</p>
+          <ul class="points">
+            <li>Web crawling of tweets and analysis of company practices</li>
+            <li>Created transformer (deep learning) models for data analysis and reports (<a href="https://huggingface.co/SallySims/models">models on Hugging Face</a>)</li>
+          </ul>
+        </li>
+
+        <li class="item">
+          <p class="when">2024–2025</p>
+          <h3>Senior Researcher</h3>
+          <p class="org">Healthwatch Barnet, London, UK</p>
+          <ul class="points">
+            <li>Reviewed GP websites in the London Borough of Barnet</li>
+            <li>Carried out qualitative analysis of client experience with blood pressure and cardiovascular disease services from the Healthy Heart Project</li>
+            <li>Produced KPI reports on health services in Barnet</li>
+            <li>Analysed mystery client data for care homes in Barnet</li>
+          </ul>
+        </li>
+
+        <li class="item">
+          <p class="when">2022–2023</p>
+          <h3>Data, Monitoring and Contract Coordinator</h3>
+          <p class="org">Shoreditch Trust, London, UK</p>
+          <ul class="points">
+            <li>Built dashboards and KPI reports (GDPR-compliant) with Salesforce and Power BI</li>
+            <li>Collected, assessed and mapped mental health data after service delivery</li>
+            <li>Trained staff on Salesforce, Power BI and Flourish</li>
+            <li>Migrated and cleansed data using Data Loader and Contact Merge plugins in Salesforce</li>
+            <li>Designed questionnaires and interview guides for data collection and storage in Salesforce and other tools</li>
+          </ul>
+        </li>
+
+        <li class="item">
+          <p class="when">2021–2023</p>
+          <h3>Researcher</h3>
+          <p class="org">Department of International Development, LSE, UK</p>
+          <ul class="points">
+            <li>Analysed data for the menopause, abortion and contraception project in 91 LMICs (<a href="https://gh.bmj.com/content/8/6/e012312">published in BMJ Global Health</a>)</li>
+          </ul>
+        </li>
+
+        <li class="item">
+          <p class="when">2018–2019</p>
+          <h3>Researcher</h3>
+          <p class="org">Department of Applied Economics and Demography, National Research University Higher School of Economics, Russia</p>
+          <ul class="points">
+            <li>Analysed data on competition in friendship networks in Uganda</li>
+            <li>Reviewed literature on friendships, rewards and networking among young people</li>
+          </ul>
+        </li>
+
+        <li class="item">
+          <p class="when">2012–2017</p>
+          <h3>Data Support</h3>
+          <p class="org">Planned Parenthood Association of Ghana and Marie Stopes International, Cape Coast, Ghana</p>
+          <ul class="points">
+            <li>Analysed contraception data among service users</li>
+            <li>Worked with tertiary institutions to create a sexual harassment policy</li>
+            <li>Recruited and trained peer educators (including inmates in prisons) and volunteers</li>
+            <li>Planned and organised outreach programmes (volunteer recruitment and family planning use)</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="software">
+      <h2>Software contribution</h2>
+      <ol class="timeline">
+        <li class="item">
+          <p class="when">Python package</p>
+          <h3><a href="https://pypi.org/project/cpu3drender/">cpu3drender</a></h3>
+          <p class="note">An all-Python, Blender-like package with a live viewport, playback of 3D animation scenes and rendering to video, running on CPU or GPU.</p>
+        </li>
+        <li class="item">
+          <p class="when">Python package</p>
+          <h3><a href="https://pypi.org/project/cpu3dcinema/">cpu3dcinema</a></h3>
+          <p class="note">A Python package for building, playing back and rendering 3D film scenes on the CPU, developed alongside cpu3drender.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="conferences">
+      <h2>Conferences and training schools</h2>
+      <ol class="timeline">
+
+        <li class="item">
+          <p class="when">2025</p>
+          <h3>British Society for Population Studies Conference</h3>
+          <p class="org">Swansea University, UK</p>
+          <p class="note">Presented in the session “Diverse approaches to prediction”: <em>Cardiac AI: Heart disease prediction with deep learning</em> (with Daria Godorozha). <a href="https://www.lse.ac.uk/international-development/research/british-society-for-population-studies/Assets/BSPS-Timetable-2025-vFINAL.pdf">Programme</a></p>
+        </li>
+
+        <li class="item">
+          <p class="when">5–7 September 2022</p>
+          <h3>British Society for Population Studies Conference</h3>
+          <p class="org">University of Winchester, UK</p>
+          <p class="note">Presented <em>The good, the bad and the ugly: Biomarkers and anthropometric predictors of diagnosed diabetes among adults in Lesotho</em>. <a href="https://www.lse.ac.uk/international-development/research/british-society-for-population-studies/Assets/documents/BSPS-Programme-2022.pdf">Programme</a></p>
+        </li>
+
+        <li class="item">
+          <p class="when">December 2021</p>
+          <h3>International Population Conference (IUSSP)</h3>
+          <p class="org">Virtual</p>
+          <p class="note">Presented <em>Who Wears the Crown? Biomarkers and Anthropometric Indices Prediction of Cardiometabolic Diseases among Adults in Malawi</em>. <a href="https://iussp.org/sites/default/files/IPC2021_Scientific_Programme_(Final_except_for_late_updates).pdf">Programme</a></p>
+        </li>
+
+        <li class="item">
+          <p class="when">6–8 February 2019</p>
+          <h3>10th Demographic Conference of “Young Demographers”</h3>
+          <p class="org">Charles University, Prague, Czech Republic</p>
+          <ul class="points">
+            <li>Poster: <em>The Contribution of Infectious and External Causes of Death to the Variations in Life Expectancy among Males and Females in South Africa from 2000 to 2005</em></li>
+            <li>Poster: <em>Spatial Variations in the Prevalence of Socio-Demographic Factors Influencing Visual Impairment in Ghana: A Bouquet of Images</em></li>
+            <li>Attended a workshop on R programming</li>
+          </ul>
+          <p class="note"><a href="https://www.hse.ru/en/ma/pd/news/253584573.html">Report from HSE University</a></p>
+        </li>
+
+        <li class="item">
+          <p class="when">24 September – 5 October 2018</p>
+          <h3>International Autumn School: Demographic methods in public health research</h3>
+          <p class="org">Invited participant, with HSE University</p>
+          <p class="note">Sessions on demographic data sources, decomposition methods and micro-simulation models. <a href="https://hse.ru/en/ma/pd/news/227285435.html">Report from HSE University</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li class="item">
+          <p class="when">2020–2026</p>
+          <h3>Population Studies / Demography (Postgraduate)</h3>
+          <p class="org">London School of Economics and Political Science (LSE), UK</p>
+          <ul class="points">
+            <li>Non-communicable diseases, biomarkers and anthropometrics, large-scale text mining, deep and machine learning, low- and middle-income countries</li>
+          </ul>
+        </li>
+        <li class="item">
+          <p class="when">2017–2019</p>
+          <h3>Population and Development (MA)</h3>
+          <p class="org">National Research University Higher School of Economics, Russia</p>
+          <ul class="points">
+            <li>Mortality, ageing and low- and middle-income countries</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>To save a PDF copy, print this page (Ctrl/Cmd + P).</p>
+    </footer>
+  </main>
+
+</div>
+</body>
+</html>
